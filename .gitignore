@@ -1,0 +1,35 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin
+
+# Java/Gradle build artifacts
+out
+bin
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+.vscode
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
